@@ -1,0 +1,8 @@
+opencv-python-headless
+scikit-learn
+pandas
+pillow
+tqdm
+joblib
+streamlit
+pycloudflared
