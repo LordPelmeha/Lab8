@@ -7,7 +7,7 @@ from PIL import Image, ImageOps
 from sklearn.neighbors import NearestNeighbors
 
 sys.path.insert(0, '/content')
-from app import encode_image
+from encoder import encode_image
 
 DATA_DIR = Path('/content/data')
 
